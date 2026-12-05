@@ -1,6 +1,18 @@
 # Changelog
 
 
+## [1.0.4](https://github.com/nyg/qoqa-compta/compare/v1.0.3..v1.0.4) - 2026-12-05
+
+### 🐛 Bug Fixes
+
+- [`bc4315b`](https://github.com/nyg/qoqa-compta/commit/bc4315ba542b7b879628cdf35a5da106e1002f9f) *(deps)* Update dependency lucide-react to v1.83.0 ([#189](https://github.com/nyg/qoqa-compta/issues/189))
+- [`6357ba2`](https://github.com/nyg/qoqa-compta/commit/6357ba25da7ce0f84380a9496036c10448b87c4d) *(deps)* Update all stable non-major dependencies ([#188](https://github.com/nyg/qoqa-compta/issues/188))
+
+### ⚙️ Miscellaneous
+
+- [`5d945e6`](https://github.com/nyg/qoqa-compta/commit/5d945e6a4036e7f2194230b332c301dde82115d8) Call the shared Electrobun CI and release workflows ([#191](https://github.com/nyg/qoqa-compta/issues/191))
+- [`1471b7b`](https://github.com/nyg/qoqa-compta/commit/1471b7b310d72fcbc7c6c7d95b5d96f0dca715a2) *(deps)* Lock file maintenance ([#190](https://github.com/nyg/qoqa-compta/issues/190))
+
 ## [1.0.3](https://github.com/nyg/qoqa-compta/compare/v1.0.2..v1.0.3) - 2026-11-13
 
 ### 🐛 Bug Fixes
